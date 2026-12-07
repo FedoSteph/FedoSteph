@@ -55,7 +55,7 @@
 
 <div align="center">
 
-![GitHub Activity](https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=github-compact&hide_border=true)
+![GitHub Activity](https://github-readme-activity-graph.vercel.app/graph?username=FedoSteph&theme=github-compact&hide_border=true)
 
 </div>
 
